@@ -1,0 +1,56 @@
+{
+  "model": "SVM",
+  "owner": "Nourelhouda",
+  "best_params": {
+    "C": 1,
+    "gamma": "scale",
+    "kernel": "linear"
+  },
+  "metrics": {
+    "cv_f1_macro": 0.9525922731867926,
+    "cv_accuracy_mean": 0.9525,
+    "cv_accuracy_std": 0.006673173907519583,
+    "test_accuracy": 0.975,
+    "test_precision_macro": 0.9749999999999999,
+    "test_recall_macro": 0.9749999999999999,
+    "test_f1_macro": 0.9749999999999999,
+    "test_f1_class0": 1.0,
+    "test_precision_class0": 1.0,
+    "test_recall_class0": 1.0,
+    "test_f1_class1": 0.98,
+    "test_precision_class1": 0.98,
+    "test_recall_class1": 0.98,
+    "test_f1_class2": 0.95,
+    "test_precision_class2": 0.95,
+    "test_recall_class2": 0.95,
+    "test_f1_class3": 0.97,
+    "test_precision_class3": 0.97,
+    "test_recall_class3": 0.97
+  },
+  "confusion_matrix": [
+    [
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      98,
+      2,
+      0
+    ],
+    [
+      0,
+      2,
+      95,
+      3
+    ],
+    [
+      0,
+      0,
+      3,
+      97
+    ]
+  ]
+}

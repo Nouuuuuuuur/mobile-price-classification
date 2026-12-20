@@ -1,0 +1,54 @@
+{
+  "model": "LogisticRegression",
+  "owner": "Nourelhouda",
+  "best_params": {
+    "C": 100
+  },
+  "metrics": {
+    "cv_f1_macro": 0.9518840708622915,
+    "cv_accuracy_mean": 0.951875,
+    "cv_accuracy_std": 0.008523863560616138,
+    "test_accuracy": 0.9675,
+    "test_precision_macro": 0.9673686603354212,
+    "test_recall_macro": 0.9675,
+    "test_f1_macro": 0.9673982360922659,
+    "test_f1_class0": 0.9950248756218906,
+    "test_precision_class0": 0.9900990099009901,
+    "test_recall_class0": 1.0,
+    "test_f1_class1": 0.97,
+    "test_precision_class1": 0.97,
+    "test_recall_class1": 0.97,
+    "test_f1_class2": 0.9393939393939394,
+    "test_precision_class2": 0.9489795918367347,
+    "test_recall_class2": 0.93,
+    "test_f1_class3": 0.9651741293532339,
+    "test_precision_class3": 0.9603960396039604,
+    "test_recall_class3": 0.97
+  },
+  "confusion_matrix": [
+    [
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      97,
+      2,
+      0
+    ],
+    [
+      0,
+      3,
+      93,
+      4
+    ],
+    [
+      0,
+      0,
+      3,
+      97
+    ]
+  ]
+}

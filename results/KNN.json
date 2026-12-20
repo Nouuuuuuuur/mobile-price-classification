@@ -1,0 +1,55 @@
+{
+  "model": "KNN",
+  "owner": "Nourelhouda",
+  "best_params": {
+    "n_neighbors": 15,
+    "weights": "distance"
+  },
+  "metrics": {
+    "cv_f1_macro": 0.8881097674131023,
+    "cv_accuracy_mean": 0.8875,
+    "cv_accuracy_std": 0.0034232659844072966,
+    "test_accuracy": 0.91,
+    "test_precision_macro": 0.912372651243619,
+    "test_recall_macro": 0.91,
+    "test_f1_macro": 0.910570278655133,
+    "test_f1_class0": 0.98,
+    "test_precision_class0": 0.98,
+    "test_recall_class0": 0.98,
+    "test_f1_class1": 0.914572864321608,
+    "test_precision_class1": 0.9191919191919192,
+    "test_recall_class1": 0.91,
+    "test_f1_class2": 0.8461538461538461,
+    "test_precision_class2": 0.8148148148148148,
+    "test_recall_class2": 0.88,
+    "test_f1_class3": 0.9015544041450777,
+    "test_precision_class3": 0.9354838709677419,
+    "test_recall_class3": 0.87
+  },
+  "confusion_matrix": [
+    [
+      98,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      91,
+      7,
+      0
+    ],
+    [
+      0,
+      6,
+      88,
+      6
+    ],
+    [
+      0,
+      0,
+      13,
+      87
+    ]
+  ]
+}
