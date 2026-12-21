@@ -68,7 +68,7 @@ def run_model(name, estimator, grid, owner, X_tr, X_te, y_tr, y_te, scale=True):
             metrics[f"test_precision_class{c}"] = p_c[c]
             metrics[f"test_recall_class{c}"] = r_c[c]
 
-        mlflow.set_tags({"model": name, "owner": owner})
+        mlflow.set_tags({"model": name,})
         mlflow.log_params({"seed": SEED, "n_features": X_tr.shape[1], **params})
         mlflow.log_metrics({k: float(v) for k, v in metrics.items()})
 
@@ -85,7 +85,7 @@ def run_model(name, estimator, grid, owner, X_tr, X_te, y_tr, y_te, scale=True):
         mlflow.sklearn.log_model(best, name="model", input_example=X_tr.iloc[:2],
                                  serialization_format="cloudpickle")
 
-    out = {"model": name, "owner": owner, "best_params": {k: (v if isinstance(v, (int, float, str, type(None))) else str(v)) for k, v in params.items()},
+    out = {"model": name, "best_params": {k: (v if isinstance(v, (int, float, str, type(None))) else str(v)) for k, v in params.items()},
            "metrics": {k: float(v) for k, v in metrics.items()}, "confusion_matrix": cm.tolist()}
     RESULTS.mkdir(exist_ok=True)
     (RESULTS / f"{name}.json").write_text(json.dumps(out, indent=2, ensure_ascii=False))
