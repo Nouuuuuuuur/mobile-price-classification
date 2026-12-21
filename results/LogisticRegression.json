@@ -1,6 +1,5 @@
 {
   "model": "LogisticRegression",
-  "owner": "Nourelhouda",
   "best_params": {
     "C": 100
   },

@@ -1,6 +1,5 @@
 {
   "model": "SVM",
-  "owner": "Nourelhouda",
   "best_params": {
     "C": 1,
     "gamma": "scale",

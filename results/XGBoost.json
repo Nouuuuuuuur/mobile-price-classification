@@ -1,0 +1,55 @@
+{
+  "model": "XGBoost",
+  "best_params": {
+    "learning_rate": 0.1,
+    "max_depth": 5,
+    "n_estimators": 300
+  },
+  "metrics": {
+    "cv_f1_macro": 0.9118877085539794,
+    "cv_accuracy_mean": 0.911875,
+    "cv_accuracy_std": 0.01716191277218246,
+    "test_accuracy": 0.9525,
+    "test_precision_macro": 0.9523769880912738,
+    "test_recall_macro": 0.9525,
+    "test_f1_macro": 0.9523083331093973,
+    "test_f1_class0": 0.9803921568627451,
+    "test_precision_class0": 0.9615384615384616,
+    "test_recall_class0": 1.0,
+    "test_f1_class1": 0.9393939393939394,
+    "test_precision_class1": 0.9489795918367347,
+    "test_recall_class1": 0.93,
+    "test_f1_class2": 0.9246231155778895,
+    "test_precision_class2": 0.9292929292929293,
+    "test_recall_class2": 0.92,
+    "test_f1_class3": 0.964824120603015,
+    "test_precision_class3": 0.9696969696969697,
+    "test_recall_class3": 0.96
+  },
+  "confusion_matrix": [
+    [
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      93,
+      3,
+      0
+    ],
+    [
+      0,
+      5,
+      92,
+      3
+    ],
+    [
+      0,
+      0,
+      4,
+      96
+    ]
+  ]
+}

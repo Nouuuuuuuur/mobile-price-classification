@@ -1,0 +1,54 @@
+{
+  "model": "DecisionTree",
+  "best_params": {
+    "max_depth": null,
+    "min_samples_split": 5
+  },
+  "metrics": {
+    "cv_f1_macro": 0.8466746100384539,
+    "cv_accuracy_mean": 0.8462500000000001,
+    "cv_accuracy_std": 0.018264548995253066,
+    "test_accuracy": 0.8825,
+    "test_precision_macro": 0.8827841692138308,
+    "test_recall_macro": 0.8825,
+    "test_f1_macro": 0.8823647085300075,
+    "test_f1_class0": 0.9411764705882353,
+    "test_precision_class0": 0.9230769230769231,
+    "test_recall_class0": 0.96,
+    "test_f1_class1": 0.8571428571428571,
+    "test_precision_class1": 0.875,
+    "test_recall_class1": 0.84,
+    "test_f1_class2": 0.8275862068965517,
+    "test_precision_class2": 0.8155339805825242,
+    "test_recall_class2": 0.84,
+    "test_f1_class3": 0.9035532994923858,
+    "test_precision_class3": 0.9175257731958762,
+    "test_recall_class3": 0.89
+  },
+  "confusion_matrix": [
+    [
+      96,
+      4,
+      0,
+      0
+    ],
+    [
+      8,
+      84,
+      8,
+      0
+    ],
+    [
+      0,
+      8,
+      84,
+      8
+    ],
+    [
+      0,
+      0,
+      11,
+      89
+    ]
+  ]
+}

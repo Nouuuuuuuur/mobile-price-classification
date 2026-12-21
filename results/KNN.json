@@ -1,6 +1,5 @@
 {
   "model": "KNN",
-  "owner": "Nourelhouda",
   "best_params": {
     "n_neighbors": 15,
     "weights": "distance"
